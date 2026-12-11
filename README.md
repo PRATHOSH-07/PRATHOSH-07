@@ -178,17 +178,24 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
-    <img src="https://github-readme-stats.vercel.app/api?username=PRATHOSH-07&show_icons=true&hide_border=false&bg_color=0a1128&title_color=00f0ff&icon_color=a855f7&text_color=e2e8f0&border_color=00f0ff" alt="Prathosh S GitHub Stats" height="175" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PRATHOSH-07&theme=tokyonight" alt="Prathosh S GitHub Stats" height="175" />
   </a>
   <a href="https://github.com/PRATHOSH-07">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRATHOSH-07&layout=compact&hide_border=false&bg_color=0a1128&title_color=00f0ff&text_color=e2e8f0&border_color=a855f7" alt="Prathosh S Top Languages" height="175" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PRATHOSH-07&theme=tokyonight" alt="Prathosh S Repos Per Language" height="175" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/PRATHOSH-07">
+    <img src="https://streak-stats.demolab.com?user=PRATHOSH-07&theme=tokyonight&hide_border=false&background=0a1128&stroke=00f0ff&ring=00f0ff&fire=a855f7&currStreakLabel=22d3ee&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8&border=00f0ff" alt="Prathosh S Contribution Streak" height="175" />
   </a>
 </div>
 
 <div align="center">
   <sub>
     Live telemetry sourced from GitHub API via <a href="https://github.com/PRATHOSH-07">github.com/PRATHOSH-07</a>.
-    If external stat cards are temporarily rate-limited, view live activity directly on the profile.
   </sub>
 </div>
 
@@ -199,7 +206,7 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=PRATHOSH-07&bg_color=0a1128&color=00f0ff&line=a855f7&point=22d3ee&area=true&hide_border=false&border_color=1e293b" alt="Prathosh S Contribution Activity Graph" width="100%" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PRATHOSH-07&theme=tokyonight" alt="Prathosh S Contribution Activity Graph" width="100%" />
   </a>
 </div>
 
