@@ -1,0 +1,118 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prathosh S - Full Stack Developer Command Center Header">
+  <defs>
+    <!-- Deep Midnight Navy Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0A1128"/>
+      <stop offset="100%" stop-color="#090D1F"/>
+    </linearGradient>
+
+    <!-- Electric Cyan to Violet Accent Gradient -->
+    <linearGradient id="cyber-accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 160) rotate(90) scale(220 340)">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 140) rotate(90) scale(200 320)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Neon Glow Filter -->
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-cyan)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-violet)"/>
+
+  <!-- Outer Glowing Frame -->
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="15" stroke="url(#cyber-accent)" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Corner HUD Brackets -->
+  <path d="M 24 52 L 24 24 L 52 24" stroke="#00F0FF" stroke-width="2" stroke-linecap="square" filter="url(#neon-glow)"/>
+  <path d="M 1148 24 L 1176 24 L 1176 52" stroke="#A855F7" stroke-width="2" stroke-linecap="square" filter="url(#neon-glow)"/>
+  <path d="M 24 268 L 24 296 L 52 296" stroke="#00F0FF" stroke-width="2" stroke-linecap="square" filter="url(#neon-glow)"/>
+  <path d="M 1148 296 L 1176 296 L 1176 268" stroke="#A855F7" stroke-width="2" stroke-linecap="square" filter="url(#neon-glow)"/>
+
+  <!-- Top Terminal Status Bar -->
+  <g transform="translate(54, 46)">
+    <circle cx="8" cy="8" r="4.5" fill="#00F0FF" filter="url(#neon-glow)"/>
+    <text x="24" y="12" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" fill="#00F0FF" letter-spacing="1.5">
+      SYS://COMMAND_CENTER // @PRATHOSH-07
+    </text>
+    <rect x="935" y="-4" width="155" height="24" rx="12" fill="#0F172A" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.6"/>
+    <circle cx="952" cy="8" r="3.5" fill="#10B981"/>
+    <text x="964" y="12" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" fill="#CBD5E1" letter-spacing="0.8">
+      STATUS: ONLINE
+    </text>
+  </g>
+
+  <!-- Divider Line -->
+  <line x1="54" y1="76" x2="1146" y2="76" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Main Identity Block -->
+  <g transform="translate(54, 138)">
+    <text x="0" y="0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" fill="url(#title-grad)" letter-spacing="-0.5">
+      PRATHOSH S
+    </text>
+    <text x="2" y="38" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="20" font-weight="600" fill="#00F0FF" letter-spacing="1">
+      &gt; Full Stack Developer
+    </text>
+    <text x="2" y="72" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" fill="#94A3B8" letter-spacing="0.6">
+      React  |  Node.js  |  Java  |  Spring Boot  |  MySQL  |  PHP
+    </text>
+  </g>
+
+  <!-- Right Side Futuristic Telemetry Panel -->
+  <g transform="translate(780, 102)">
+    <rect x="0" y="0" width="366" height="164" rx="10" fill="#070D1E" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="366" height="28" rx="10" fill="#0F172A"/>
+    <path d="M 0 18 L 0 28 L 366 28 L 366 18" fill="#0F172A"/>
+    <line x1="0" y1="28" x2="366" y2="28" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="18" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#A855F7" letter-spacing="1">
+      NODE_TELEMETRY
+    </text>
+    <circle cx="344" cy="14" r="3.5" fill="#00F0FF"/>
+
+    <text x="16" y="54" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#64748B">ROLE</text>
+    <text x="112" y="54" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#E2E8F0">Software Developer Trainee</text>
+
+    <text x="16" y="80" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#64748B">ORG</text>
+    <text x="112" y="80" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#E2E8F0">QMEX Solutions, Coimbatore</text>
+
+    <text x="16" y="106" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#64748B">DOMAIN</text>
+    <text x="112" y="106" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#22D3EE">Web Apps, POS &amp; REST APIs</text>
+
+    <text x="16" y="132" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#64748B">FOCUS</text>
+    <text x="112" y="132" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#C084FC">Full Stack &amp; AI Workflows</text>
+  </g>
+
+  <!-- Bottom Accent Bar -->
+  <rect x="54" y="286" width="1092" height="3" rx="1.5" fill="url(#cyber-accent)" opacity="0.75"/>
+</svg>

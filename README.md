@@ -1,0 +1,219 @@
+<!-- 01. PREMIUM HEADER / DEVELOPER IDENTITY -->
+<div align="center">
+  <a href="https://github.com/PRATHOSH-07">
+    <img src="./assets/profile-banner.svg" alt="Prathosh S — Full Stack Developer Command Center" width="100%" />
+  </a>
+</div>
+
+<br/>
+
+<!-- 02. PROFILE IMAGE AND SYSTEM INFORMATION -->
+<div align="center">
+  <a href="https://github.com/PRATHOSH-07">
+    <img src="./assets/profile-card.svg" alt="Prathosh S — Developer System Information Dashboard" width="100%" />
+  </a>
+</div>
+
+<div align="center">
+  <sub>
+    <strong>Identity Node:</strong>
+    <a href="https://github.com/PRATHOSH-07">@PRATHOSH-07</a>
+    &nbsp;&bull;&nbsp;
+    <strong>Base:</strong> Coimbatore, Tamil Nadu
+    &nbsp;&bull;&nbsp;
+    <strong>Focus:</strong> React &middot; Node.js &middot; Java &middot; Spring Boot
+  </sub>
+</div>
+
+---
+
+<!-- 03. PROFESSIONAL INTRODUCTION -->
+## `01 // PROFESSIONAL OVERVIEW`
+
+Full Stack Developer with hands-on experience building **live business websites, e-commerce platforms, desktop billing/POS software, and REST API integrations**.
+
+- **End-to-End Delivery:** Experienced across frontend UI, backend architecture, MySQL database design, Razorpay payment integration, hosting, DNS configuration, and production deployment.
+- **Production & Training Background:** Completed the **Java Full Stack Developer Program (Grade A)** at Capgemini Digital Academy – AISECT, and contributed to **3 live client projects** during an internship at QMEX Solutions before transitioning to Software Developer Trainee.
+- **Current Exploration:** Modern web technologies, interactive 3D/animated web experiences, and AI-assisted software development workflows.
+
+---
+
+<!-- 04. TECHNICAL SKILLS AND TECHNOLOGY STACK -->
+## `02 // TECHNICAL STACK`
+
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="Prathosh S — Technical Stack Matrix" width="100%" />
+</div>
+
+<br/>
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Programming Languages** | `Java` &middot; `JavaScript (ES6+)` &middot; `PHP` &middot; `SQL` &middot; `HTML5` &middot; `CSS3` |
+| **Frontend** | `React` &middot; `Next.js` &middot; `Vite` &middot; `Tailwind CSS` &middot; `Bootstrap` &middot; `Framer Motion` &middot; `Three.js` &middot; `React Three Fiber` |
+| **Backend** | `Node.js` &middot; `Express.js` &middot; `PHP` &middot; `Spring Boot` &middot; `Spring MVC` &middot; `Hibernate/JPA` &middot; `REST APIs` &middot; `Firebase Authentication` |
+| **Database** | `MySQL` &middot; `Database Design` |
+| **Tools & Deployment** | `Git` &middot; `GitHub` &middot; `Maven` &middot; `Postman` &middot; `Razorpay` &middot; `Electron` &middot; `Hosting` &middot; `DNS` &middot; `QR/Barcode Workflows` &middot; `Excel Reporting` |
+| **AI Tools** | `Antigravity` &middot; `Google Flow` |
+
+---
+
+<!-- 05. PROFESSIONAL EXPERIENCE TIMELINE -->
+## `03 // EXPERIENCE TIMELINE`
+
+### **QMEX Solutions** — Coimbatore
+*May 2026 – Present*
+
+| Role | Timeline | Key Contributions |
+| :--- | :--- | :--- |
+| **Software Developer Trainee** | `Sep 2026 – Present` | &bull; Developed the **Newly Weds Matrimony** website and multi-step registration wizard using Next.js and Node.js with AI-assisted workflow.<br/>&bull; Built company websites including [tech.qmex.in](https://tech.qmex.in), [qmex.in](https://qmex.in), and contributed to digital marketing website development.<br/>&bull; Created AI-generated promotional videos using **Google Flow**. |
+| **Software Developer Intern** | `May 2026 – Aug 2026` | &bull; Contributed to **3 live client projects**: **MD Fashions**, **Schenverse**, and **JPJewels** across frontend, backend, and deployment.<br/>&bull; Implemented **Razorpay** payment integration and managed hosting, DNS configuration, and production deployment.<br/>&bull; Applied AI-assisted development workflows for faster building, debugging, and testing. |
+
+---
+
+<!-- 06. FEATURED PROJECT SHOWCASE -->
+## `04 // FEATURED PROJECTS`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 // MD FASHIONS</strong><br/>
+      <sub><code>Retail E-commerce Website + Billing/POS Software</code></sub>
+      <br/><br/>
+      <strong>Live:</strong> <a href="https://mdfashions.in">mdfashions.in</a><br/>
+      <strong>Stack:</strong> <code>React</code> <code>Node.js</code> <code>Express.js</code> <code>MySQL</code> <code>Razorpay</code> <code>Firebase Auth</code> <code>Electron</code>
+      <br/><br/>
+      Customer-facing e-commerce platform and desktop billing/POS application backed by MySQL product, customer, inventory, sales, and order REST APIs.
+      <ul>
+        <li>Product, stock, and inventory management</li>
+        <li>Barcode and QR product lookup</li>
+        <li>Billing history, reporting/export, and order-status lifecycle</li>
+        <li>Razorpay integration with backend order validation</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 // JPJEWELS</strong><br/>
+      <sub><code>E-commerce Website</code></sub>
+      <br/><br/>
+      <strong>Live:</strong> <a href="https://jpjewel.in">jpjewel.in</a><br/>
+      <strong>Stack:</strong> <code>React</code> <code>PHP</code> <code>MySQL</code> <code>Razorpay</code>
+      <br/><br/>
+      Full-stack e-commerce storefront built with a React frontend and PHP/MySQL backend.
+      <ul>
+        <li>Developed responsive frontend and PHP backend workflows</li>
+        <li>Integrated Razorpay payment gateway</li>
+        <li>Handled production hosting, DNS configuration, and deployment</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 // SCHENVERSE</strong><br/>
+      <sub><code>Business / SaaS Website</code></sub>
+      <br/><br/>
+      <strong>Live:</strong> <a href="https://schenverse.in">schenverse.in</a><br/>
+      <strong>Stack:</strong> <code>React 19</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Framer Motion</code> <code>Three.js</code>
+      <br/><br/>
+      Responsive business/SaaS web presence engineered for visual polish and search visibility.
+      <ul>
+        <li>Animated UI interactions with Framer Motion</li>
+        <li>Lightweight 3D elements powered by Three.js</li>
+        <li>Reusable React components, SEO-oriented structure, hosting &amp; DNS</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 // NEWLY WEDS MATRIMONY</strong><br/>
+      <sub><code>Website + Registration Wizard</code></sub>
+      <br/><br/>
+      <strong>Status:</strong> <code>Not Yet Deployed</code><br/>
+      <strong>Stack:</strong> <code>Next.js</code> <code>Node.js</code>
+      <br/><br/>
+      Matrimony landing experience paired with a structured multi-step user registration wizard.
+      <ul>
+        <li>Built responsive landing page in Next.js</li>
+        <li>Implemented multi-step registration flow with Node.js</li>
+        <li>Currently in pre-deployment stage (not yet deployed to a domain)</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>05 // QMEX WEBSITE DEVELOPMENT</strong> &mdash; <a href="https://qmex.in">qmex.in</a> &amp; <a href="https://tech.qmex.in">tech.qmex.in</a></summary>
+  <br/>
+  <ul>
+    <li>Contributed to corporate and technology web properties including <a href="https://qmex.in">qmex.in</a> and <a href="https://tech.qmex.in">tech.qmex.in</a>.</li>
+    <li>Supported digital marketing website development and promotional media workflows.</li>
+  </ul>
+</details>
+
+---
+
+<!-- 07. EDUCATION AND CERTIFICATION -->
+## `05 // EDUCATION & CERTIFICATION`
+
+| Credential | Institution | Details |
+| :--- | :--- | :--- |
+| **M.Sc. Computer Science** | Karpagam Academy of Higher Education | `2025` &middot; **8.1 CGPA** |
+| **B.Sc. Information Technology** | PSG College of Arts and Science | `2023` &middot; **7.0 CGPA** |
+| **Java Full Stack Developer Program** | Capgemini Digital Academy – AISECT | `Dec 2025 – Apr 2026` &middot; **Grade A** |
+
+> **Training Focus (Capgemini Digital Academy – AISECT):** Core Java, OOP, SQL/MySQL, HTML, CSS, JavaScript, Spring, Spring Boot, REST APIs, layered architecture, Maven, Git, and Postman.
+
+---
+
+<!-- 08. RESEARCH AND ACHIEVEMENTS -->
+## `06 // RESEARCH & ACHIEVEMENTS`
+
+| Type | Milestone |
+| :--- | :--- |
+| **Research Publication** | Published research paper: *"Optimizing Crop Yield: IoT & ML-based Soil Testing and Crop Recommendation System"* |
+| **Certification** | Java Full Stack Developer Certificate of Completion, **Grade A** — Capgemini Digital Academy, AISECT |
+| **Industry Recognition** | Internship Completion Certificate from **QMEX Solutions** for contributions to 3 live client projects |
+
+---
+
+<!-- 09. GITHUB STATISTICS -->
+## `07 // GITHUB TELEMETRY`
+
+<div align="center">
+  <a href="https://github.com/PRATHOSH-07">
+    <img src="https://github-readme-stats.vercel.app/api?username=PRATHOSH-07&show_icons=true&hide_border=false&bg_color=0a1128&title_color=00f0ff&icon_color=a855f7&text_color=e2e8f0&border_color=00f0ff" alt="Prathosh S GitHub Stats" height="175" />
+  </a>
+  <a href="https://github.com/PRATHOSH-07">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRATHOSH-07&layout=compact&hide_border=false&bg_color=0a1128&title_color=00f0ff&text_color=e2e8f0&border_color=a855f7" alt="Prathosh S Top Languages" height="175" />
+  </a>
+</div>
+
+<div align="center">
+  <sub>
+    Live telemetry sourced from GitHub API via <a href="https://github.com/PRATHOSH-07">github.com/PRATHOSH-07</a>.
+    If external stat cards are temporarily rate-limited, view live activity directly on the profile.
+  </sub>
+</div>
+
+---
+
+<!-- 10. CONTRIBUTION GRAPH -->
+## `08 // CONTRIBUTION ACTIVITY`
+
+<div align="center">
+  <a href="https://github.com/PRATHOSH-07">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=PRATHOSH-07&bg_color=0a1128&color=00f0ff&line=a855f7&point=22d3ee&area=true&hide_border=false&border_color=1e293b" alt="Prathosh S Contribution Activity Graph" width="100%" />
+  </a>
+</div>
+
+---
+
+<!-- 11. CONTACT AND SOCIAL LINKS -->
+## `09 // CONNECT`
+
+<div align="center">
+
+| Channel | Endpoint |
+| :--- | :--- |
+| **GitHub** | [github.com/PRATHOSH-07](https://github.com/PRATHOSH-07) |
+| **Email** | [sprathosh3@gmail.com](mailto:sprathosh3@gmail.com) |
+| **Location** | Coimbatore, Tamil Nadu, India |
+
+</div>

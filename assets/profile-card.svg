@@ -1,0 +1,131 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prathosh S - Developer System Information Dashboard">
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060B19"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+
+    <linearGradient id="border-grad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="avatar-ring" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <rect width="1200" height="360" rx="14" fill="url(#card-bg)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="13" stroke="url(#border-grad)" stroke-width="1.2" stroke-opacity="0.6"/>
+
+  <!-- Top Terminal Bar -->
+  <rect x="1" y="1" width="1198" height="36" rx="13" fill="#0F172A"/>
+  <rect x="1" y="20" width="1198" height="17" fill="#0F172A"/>
+  <line x1="1" y1="37" x2="1199" y2="37" stroke="#1E293B" stroke-width="1"/>
+
+  <circle cx="24" cy="19" r="5" fill="#EF4444" fill-opacity="0.85"/>
+  <circle cx="42" cy="19" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="60" cy="19" r="5" fill="#10B981" fill-opacity="0.85"/>
+  <text x="84" y="23" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#94A3B8">
+    prathosh@command-center:~$ neofetch --profile
+  </text>
+  <text x="1030" y="23" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" fill="#00F0FF">
+    SYS_INFO // v2.0
+  </text>
+
+  <!-- Left Panel: Developer Identity Emblem -->
+  <g transform="translate(36, 62)">
+    <rect x="0" y="0" width="310" height="270" rx="10" fill="#080F24" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Hexagonal Cyber Emblem -->
+    <g transform="translate(155, 102)">
+      <circle cx="0" cy="0" r="64" stroke="url(#avatar-ring)" stroke-width="2" stroke-dasharray="8 4" opacity="0.85"/>
+      <circle cx="0" cy="0" r="54" fill="#0F172A" stroke="#00F0FF" stroke-width="1.5" filter="url(#glow-soft)"/>
+      <text x="0" y="12" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="34" font-weight="800" fill="#F8FAFC" letter-spacing="2">
+        PS
+      </text>
+      <text x="0" y="34" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" fill="#00F0FF" letter-spacing="1.5">
+        DEV_NODE
+      </text>
+    </g>
+
+    <text x="155" y="198" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">
+      Prathosh S
+    </text>
+    <text x="155" y="220" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#22D3EE">
+      @PRATHOSH-07
+    </text>
+
+    <rect x="45" y="236" width="220" height="22" rx="6" fill="#0F172A" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="155" y="251" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#C084FC">
+      Full Stack Developer
+    </text>
+  </g>
+
+  <!-- Right Panel: System Specifications -->
+  <g transform="translate(372, 62)">
+    <rect x="0" y="0" width="792" height="270" rx="10" fill="#080F24" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Column Headers -->
+    <text x="24" y="30" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" font-weight="700" fill="#00F0FF" letter-spacing="1">
+      SYSTEM_SPECIFICATIONS
+    </text>
+    <line x1="24" y1="42" x2="768" y2="42" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Left Column Key-Value Pairs -->
+    <g transform="translate(24, 70)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13">
+      <text x="0" y="0" fill="#64748B">USER</text>
+      <text x="125" y="0" fill="#F8FAFC">Prathosh S (PRATHOSH-07)</text>
+
+      <text x="0" y="34" fill="#64748B">ROLE</text>
+      <text x="125" y="34" fill="#22D3EE">Software Developer Trainee</text>
+
+      <text x="0" y="68" fill="#64748B">COMPANY</text>
+      <text x="125" y="68" fill="#E2E8F0">QMEX Solutions, Coimbatore</text>
+
+      <text x="0" y="102" fill="#64748B">LOCATION</text>
+      <text x="125" y="102" fill="#E2E8F0">Coimbatore, Tamil Nadu</text>
+
+      <text x="0" y="136" fill="#64748B">EDUCATION</text>
+      <text x="125" y="136" fill="#E2E8F0">M.Sc. Computer Science (8.1)</text>
+
+      <text x="0" y="170" fill="#64748B">CERTIFIED</text>
+      <text x="125" y="170" fill="#C084FC">Java Full Stack (Grade A)</text>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="406" y1="56" x2="406" y2="246" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Right Column Key-Value Pairs -->
+    <g transform="translate(430, 70)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13">
+      <text x="0" y="0" fill="#64748B">FRONTEND</text>
+      <text x="115" y="0" fill="#E2E8F0">React, Next.js, Vite, Tailwind</text>
+
+      <text x="0" y="34" fill="#64748B">BACKEND</text>
+      <text x="115" y="34" fill="#E2E8F0">Node.js, Spring Boot, PHP</text>
+
+      <text x="0" y="68" fill="#64748B">DATABASE</text>
+      <text x="115" y="68" fill="#E2E8F0">MySQL, Relational Design</text>
+
+      <text x="0" y="102" fill="#64748B">PAYMENTS</text>
+      <text x="115" y="102" fill="#22D3EE">Razorpay API Integration</text>
+
+      <text x="0" y="136" fill="#64748B">INFRA</text>
+      <text x="115" y="136" fill="#E2E8F0">Hosting, DNS, Electron, Git</text>
+
+      <text x="0" y="170" fill="#64748B">AI_STACK</text>
+      <text x="115" y="170" fill="#C084FC">Antigravity, Google Flow</text>
+    </g>
+  </g>
+</svg>
