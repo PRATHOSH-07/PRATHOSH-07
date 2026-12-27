@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
-    <img src="./assets/animated-banner.svg?v=3" alt="Prathosh S — Full Stack Developer Command Center" width="100%" />
+    <img src="./assets/animated-banner.svg?v=4" alt="Prathosh S — Full Stack Developer Command Center" width="100%" />
   </a>
 </div>
 
@@ -19,7 +19,7 @@
 
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
-    <img src="./assets/animated-card.svg?v=3" alt="Prathosh S — Developer System Information Dashboard" width="100%" />
+    <img src="./assets/animated-card.svg?v=4" alt="Prathosh S — Developer System Information Dashboard" width="100%" />
   </a>
 </div>
 
@@ -34,7 +34,7 @@
   </sub>
 </div>
 
-<div align="center"><img src="./assets/animated-divider.svg?v=3" width="100%" alt="Animated divider" /></div>
+<div align="center"><img src="./assets/animated-divider.svg?v=4" width="100%" alt="Animated divider" /></div>
 
 ## `01 // PROFESSIONAL OVERVIEW`
 
@@ -207,7 +207,7 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 ---
 
-<div align="center"><img src="./assets/animated-divider.svg?v=3" width="100%" alt="Animated divider" /></div>
+<div align="center"><img src="./assets/animated-divider.svg?v=4" width="100%" alt="Animated divider" /></div>
 
 ## `09 // CONNECT`
 
