@@ -51,7 +51,7 @@ Full Stack Developer with hands-on experience building **live business websites,
 ## `02 // TECHNICAL STACK`
 
 <div align="center">
-  <img src="./assets/tech-stack.svg" alt="Prathosh S — Technical Stack Matrix" width="100%" />
+  <img src="./assets/animated-stack.svg?v=1" alt="Prathosh S — Technical Stack Matrix" width="100%" />
 </div>
 
 <br/>
