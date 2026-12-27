@@ -1,13 +1,22 @@
-<!-- 01. PREMIUM HEADER / DEVELOPER IDENTITY -->
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
     <img src="./assets/profile-banner.svg" alt="Prathosh S — Full Stack Developer Command Center" width="100%" />
   </a>
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;React+%C2%B7+Node.js+%C2%B7+Java+%C2%B7+Spring+Boot;I+build+live+business+products;3D+animated+web+experiences" alt="Typing introduction" />
+</div>
+
+<div align="center">
+  <a href="https://prathosh-s-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-22D3EE?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/prathosh-s-471a10367"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sprathosh3@gmail.com"><img src="https://img.shields.io/badge/Email-sprathosh3%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open_to-Full_Stack_Roles-22C55E?style=for-the-badge" alt="Open to Full Stack roles" />
+</div>
+
 <br/>
 
-<!-- 02. PROFILE IMAGE AND SYSTEM INFORMATION -->
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
     <img src="./assets/profile-card.svg" alt="Prathosh S — Developer System Information Dashboard" width="100%" />
@@ -21,24 +30,24 @@
     &nbsp;&bull;&nbsp;
     <strong>Base:</strong> Coimbatore, Tamil Nadu
     &nbsp;&bull;&nbsp;
-    <strong>Focus:</strong> React &middot; Node.js &middot; Java &middot; Spring Boot
+    <strong>Open to:</strong> Coimbatore &middot; Chennai &middot; Bengaluru &middot; Remote
   </sub>
 </div>
 
 ---
 
-<!-- 03. PROFESSIONAL INTRODUCTION -->
 ## `01 // PROFESSIONAL OVERVIEW`
 
 Full Stack Developer with hands-on experience building **live business websites, e-commerce platforms, desktop billing/POS software, and REST API integrations**.
 
-- **End-to-End Delivery:** Experienced across frontend UI, backend architecture, MySQL database design, Razorpay payment integration, hosting, DNS configuration, and production deployment.
+- **End-to-End Delivery:** Frontend UI, backend architecture, MySQL database design, Razorpay payment integration, hosting, DNS configuration, and production deployment.
 - **Production & Training Background:** Completed the **Java Full Stack Developer Program (Grade A)** at Capgemini Digital Academy – AISECT, and contributed to **3 live client projects** during an internship at QMEX Solutions before transitioning to Software Developer Trainee.
 - **Current Exploration:** Modern web technologies, interactive 3D/animated web experiences, and AI-assisted software development workflows.
 
+> **Now building:** Daily 3D animated website demos — turning product stories into scroll-driven, interactive web experiences.
+
 ---
 
-<!-- 04. TECHNICAL SKILLS AND TECHNOLOGY STACK -->
 ## `02 // TECHNICAL STACK`
 
 <div align="center">
@@ -58,7 +67,6 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 ---
 
-<!-- 05. PROFESSIONAL EXPERIENCE TIMELINE -->
 ## `03 // EXPERIENCE TIMELINE`
 
 ### **QMEX Solutions** — Coimbatore
@@ -66,12 +74,11 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 | Role | Timeline | Key Contributions |
 | :--- | :--- | :--- |
-| **Software Developer Trainee** | `Sep 2026 – Present` | &bull; Developed the **Newly Weds Matrimony** website and multi-step registration wizard using Next.js and Node.js with AI-assisted workflow.<br/>&bull; Built company websites including [tech.qmex.in](https://tech.qmex.in), [qmex.in](https://qmex.in), and contributed to digital marketing website development.<br/>&bull; Created AI-generated promotional videos using **Google Flow**. |
-| **Software Developer Intern** | `May 2026 – Aug 2026` | &bull; Contributed to **3 live client projects**: **MD Fashions**, **Schenverse**, and **JPJewels** across frontend, backend, and deployment.<br/>&bull; Implemented **Razorpay** payment integration and managed hosting, DNS configuration, and production deployment.<br/>&bull; Applied AI-assisted development workflows for faster building, debugging, and testing. |
+| **Software Developer Trainee** | `Sep 2026 – Present` | &bull; Developed the **Newly Weds Matrimony** website and multi-step registration wizard using Next.js and Node.js.<br/>&bull; Built company websites including [tech.qmex.in](https://tech.qmex.in) and [qmex.in](https://qmex.in).<br/>&bull; Created AI-generated promotional videos using **Google Flow**. |
+| **Software Developer Intern** | `May 2026 – Aug 2026` | &bull; Contributed to **3 live client projects**: **MD Fashions**, **Schenverse**, and **JPJewels**.<br/>&bull; Implemented **Razorpay** payment integration and managed hosting, DNS, and production deployment.<br/>&bull; Applied AI-assisted development workflows for faster building, debugging, and testing. |
 
 ---
 
-<!-- 06. FEATURED PROJECT SHOWCASE -->
 ## `04 // FEATURED PROJECTS`
 
 <table>
@@ -100,9 +107,9 @@ Full Stack Developer with hands-on experience building **live business websites,
       <br/><br/>
       Full-stack e-commerce storefront built with a React frontend and PHP/MySQL backend.
       <ul>
-        <li>Developed responsive frontend and PHP backend workflows</li>
-        <li>Integrated Razorpay payment gateway</li>
-        <li>Handled production hosting, DNS configuration, and deployment</li>
+        <li>Responsive frontend and PHP backend workflows</li>
+        <li>Razorpay payment gateway integration</li>
+        <li>Production hosting, DNS configuration, and deployment</li>
       </ul>
     </td>
   </tr>
@@ -125,14 +132,14 @@ Full Stack Developer with hands-on experience building **live business websites,
       <strong>04 // NEWLY WEDS MATRIMONY</strong><br/>
       <sub><code>Website + Registration Wizard</code></sub>
       <br/><br/>
-      <strong>Status:</strong> <code>Not Yet Deployed</code><br/>
+      <strong>Status:</strong> <code>Pre-deployment</code><br/>
       <strong>Stack:</strong> <code>Next.js</code> <code>Node.js</code>
       <br/><br/>
       Matrimony landing experience paired with a structured multi-step user registration wizard.
       <ul>
-        <li>Built responsive landing page in Next.js</li>
-        <li>Implemented multi-step registration flow with Node.js</li>
-        <li>Currently in pre-deployment stage (not yet deployed to a domain)</li>
+        <li>Responsive landing page in Next.js</li>
+        <li>Multi-step registration flow with Node.js</li>
+        <li>Currently in pre-deployment stage</li>
       </ul>
     </td>
   </tr>
@@ -149,7 +156,6 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 ---
 
-<!-- 07. EDUCATION AND CERTIFICATION -->
 ## `05 // EDUCATION & CERTIFICATION`
 
 | Credential | Institution | Details |
@@ -158,11 +164,10 @@ Full Stack Developer with hands-on experience building **live business websites,
 | **B.Sc. Information Technology** | PSG College of Arts and Science | `2023` &middot; **7.0 CGPA** |
 | **Java Full Stack Developer Program** | Capgemini Digital Academy – AISECT | `Dec 2025 – Apr 2026` &middot; **Grade A** |
 
-> **Training Focus (Capgemini Digital Academy – AISECT):** Core Java, OOP, SQL/MySQL, HTML, CSS, JavaScript, Spring, Spring Boot, REST APIs, layered architecture, Maven, Git, and Postman.
+> **Training Focus:** Core Java, OOP, SQL/MySQL, HTML, CSS, JavaScript, Spring, Spring Boot, REST APIs, layered architecture, Maven, Git, and Postman.
 
 ---
 
-<!-- 08. RESEARCH AND ACHIEVEMENTS -->
 ## `06 // RESEARCH & ACHIEVEMENTS`
 
 | Type | Milestone |
@@ -173,7 +178,6 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 ---
 
-<!-- 09. GITHUB STATISTICS -->
 ## `07 // GITHUB TELEMETRY`
 
 <div align="center">
@@ -185,23 +189,14 @@ Full Stack Developer with hands-on experience building **live business websites,
   </a>
 </div>
 
-<br/>
-
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
     <img src="https://streak-stats.demolab.com?user=PRATHOSH-07&theme=tokyonight&hide_border=false&background=0a1128&stroke=00f0ff&ring=00f0ff&fire=a855f7&currStreakLabel=22d3ee&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8&border=00f0ff" alt="Prathosh S Contribution Streak" height="175" />
   </a>
 </div>
 
-<div align="center">
-  <sub>
-    Live telemetry sourced from GitHub API via <a href="https://github.com/PRATHOSH-07">github.com/PRATHOSH-07</a>.
-  </sub>
-</div>
-
 ---
 
-<!-- 10. CONTRIBUTION GRAPH -->
 ## `08 // CONTRIBUTION ACTIVITY`
 
 <div align="center">
@@ -212,16 +207,21 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 ---
 
-<!-- 11. CONTACT AND SOCIAL LINKS -->
 ## `09 // CONNECT`
 
 <div align="center">
 
 | Channel | Endpoint |
 | :--- | :--- |
+| **Portfolio** | [prathosh-s-portfolio.vercel.app](https://prathosh-s-portfolio.vercel.app/) |
+| **LinkedIn** | [linkedin.com/in/prathosh-s-471a10367](https://linkedin.com/in/prathosh-s-471a10367) |
 | **GitHub** | [github.com/PRATHOSH-07](https://github.com/PRATHOSH-07) |
 | **Email** | [sprathosh3@gmail.com](mailto:sprathosh3@gmail.com) |
 | **Location** | Coimbatore, Tamil Nadu, India |
+| **Availability** | Open to Full Stack Developer roles — Coimbatore, Chennai, Bengaluru & Remote |
+
+<br/>
+
+<strong>Build. Ship. Improve. Repeat.</strong>
 
 </div>
-<!-- PRATHOSH-07 profile -->
