@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
-    <img src="./assets/profile-banner.svg" alt="Prathosh S — Full Stack Developer Command Center" width="100%" />
+    <img src="./assets/animated-banner.svg" alt="Prathosh S — Full Stack Developer Command Center" width="100%" />
   </a>
 </div>
 
@@ -19,7 +19,7 @@
 
 <div align="center">
   <a href="https://github.com/PRATHOSH-07">
-    <img src="./assets/profile-card.svg" alt="Prathosh S — Developer System Information Dashboard" width="100%" />
+    <img src="./assets/animated-card.svg" alt="Prathosh S — Developer System Information Dashboard" width="100%" />
   </a>
 </div>
 
@@ -34,7 +34,7 @@
   </sub>
 </div>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="Animated divider" /></div>
 
 ## `01 // PROFESSIONAL OVERVIEW`
 
@@ -207,6 +207,8 @@ Full Stack Developer with hands-on experience building **live business websites,
 
 ---
 
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="Animated divider" /></div>
+
 ## `09 // CONNECT`
 
 <div align="center">
@@ -225,3 +227,5 @@ Full Stack Developer with hands-on experience building **live business websites,
 <strong>Build. Ship. Improve. Repeat.</strong>
 
 </div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a855f7&height=120&section=footer" width="100%" alt="Animated wave footer" /></div>
