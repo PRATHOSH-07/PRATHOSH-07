@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1d"/><stop offset="1" stop-color="#120826"/></linearGradient>
+<linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)" stroke="#334155"/>
+<circle cx="50" cy="38" r="8" fill="#ef4444"/><circle cx="78" cy="38" r="8" fill="#f59e0b"/><circle cx="106" cy="38" r="8" fill="#22c55e"/>
+<text x="135" y="45" font-family="Consolas,monospace" font-size="17" fill="#cbd5e1">prathosh@command-center:~$ neofetch --profile</text>
+<text x="1010" y="45" font-family="Consolas,monospace" font-size="15" fill="#22d3ee">SYS_INFO // v3.0</text>
+<line x1="30" y1="65" x2="1170" y2="65" stroke="#1e293b"/>
+<g><circle cx="205" cy="180" r="82" fill="none" stroke="url(#ring)" stroke-width="3" stroke-dasharray="14 10" filter="url(#glow)"><animateTransform attributeName="transform" type="rotate" from="0 205 180" to="360 205 180" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="205" cy="180" r="66" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".5"/>
+<text x="205" y="190" text-anchor="middle" font-family="Arial" font-size="44" font-weight="800" fill="#f8fafc">PS</text>
+<text x="205" y="218" text-anchor="middle" font-family="Consolas,monospace" font-size="12" letter-spacing="3" fill="#22d3ee">DEV_NODE</text>
+<text x="205" y="292" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#f8fafc">Prathosh S</text>
+<text x="205" y="318" text-anchor="middle" font-family="Consolas,monospace" font-size="15" fill="#67e8f9">@PRATHOSH-07</text></g>
+<g font-family="Consolas,monospace" font-size="16">
+<text x="390" y="105" fill="#22d3ee" letter-spacing="3" font-size="17">SYSTEM_SPECIFICATIONS</text>
+<g fill="#94a3b8"><text x="390" y="145">USER</text><text x="390" y="180">ROLE</text><text x="390" y="215">COMPANY</text><text x="390" y="250">LOCATION</text><text x="390" y="285">EDUCATION</text><text x="390" y="320">CERTIFIED</text></g>
+<g fill="#f1f5f9"><text x="520" y="145">Prathosh S (PRATHOSH-07)</text><text x="520" y="180" fill="#67e8f9">Software Developer Trainee</text><text x="520" y="215">QMEX Solutions, Coimbatore</text><text x="520" y="250">Coimbatore, Tamil Nadu</text><text x="520" y="285">M.Sc. Computer Science (8.1)</text><text x="520" y="320" fill="#e879f9">Java Full Stack (Grade A)</text></g>
+<line x1="820" y1="120" x2="820" y2="325" stroke="#1e293b"/>
+<g fill="#94a3b8"><text x="850" y="145">FRONTEND</text><text x="850" y="180">BACKEND</text><text x="850" y="215">DATABASE</text><text x="850" y="250">PAYMENTS</text><text x="850" y="285">INFRA</text><text x="850" y="320">AI_STACK</text></g>
+<g fill="#f1f5f9"><text x="975" y="145">React, Next.js, Vite</text><text x="975" y="180">Node.js, Spring Boot</text><text x="975" y="215">MySQL, Relational Design</text><text x="975" y="250" fill="#67e8f9">Razorpay API</text><text x="975" y="285">Hosting, DNS, Electron</text><text x="975" y="320" fill="#e879f9">Antigravity, Google Flow</text></g></g>
+</svg>
